@@ -3,10 +3,9 @@
 
 ## Breadcrumb
 
-Example when the `auro-nav` slot is populated with `auro-breadcrumb` elements. The last `auro-breadcrumb` in an `auro-nav` component should represent
-the current page the user is on. It should reflect a disabled hyperlink and the `href` attribute should **NOT** be populated.
+Use `auro-breadcrumb` for each link. Leave `href` off the last one, which represents the current page.
 
-**Mobile Behavior**: On mobile viewports (576px and under), `auro-nav` will collapse to show only the previous page `auro-breadcrumb` with a back arrow.
+**Mobile behavior**: On mobile viewports (576px and under), `auro-nav` collapses to show only the previous page's `auro-breadcrumb` with a back arrow.
 
 <div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/breadcrumb.html) -->
@@ -23,7 +22,7 @@ the current page the user is on. It should reflect a disabled hyperlink and the 
 
 ## Anchornav
 
-This example shows a user how set up an `auro-nav` component using `auro-anchorlinks` to efficiently jump to different points in the content.
+Use `auro-anchorlink` elements inside `auro-nav` to let people jump to sections of a page.
 
 <div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/anchornav.html) -->
@@ -40,9 +39,9 @@ This example shows a user how set up an `auro-nav` component using `auro-anchorl
 
 ## Property & Attribute Examples
 
-### No Home Icon
+### No home icon
 
-Use the `noHomeIcon` attribute to remove the home icon from the `auro-nav` component with `auro-breadcrumbs`.
+Use the `noHomeIcon` attribute to remove the home icon from an `auro-nav` that contains `auro-breadcrumb` elements.
 
 <div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/no-home-icon.html) -->
@@ -57,7 +56,7 @@ Use the `noHomeIcon` attribute to remove the home icon from the `auro-nav` compo
 
 </auro-accordion>
 
-## Restyle Component with CSS Variables
+## Restyle with CSS custom properties
 
 The component may be restyled by changing the values of the following token(s).
 
