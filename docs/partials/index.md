@@ -18,9 +18,9 @@
 
 ### Breadcrumb
 
-Example using `auro-breadcrumb` for each link. This example renders as a horizontal list of links. The first icon in the list will display a home icon, all links will have a right chevron as a divider, and the last link will be disabled.
+Use `auro-breadcrumb` for each link. The links appear as a horizontal list. The first link shows a home icon, each link except the last has a right chevron as a divider, and the last link, which has no `href`, appears in a muted color.
 
-**Mobile Behavior**: On mobile viewports (576px and under), `auro-nav` will collapse to show only the previous page `auro-breadcrumb` with a back arrow.
+**Mobile behavior**: On mobile viewports (576px and under), `auro-nav` collapses to show only the previous page's `auro-breadcrumb` with a back arrow.
 
 <div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/breadcrumb.html) -->
@@ -37,7 +37,7 @@ Example using `auro-breadcrumb` for each link. This example renders as a horizon
 
 ### Anchornav
 
-This example shows a user how set up an `auro-nav` component using `auro-anchorlinks` to efficiently jump to different points in the content.
+Use `auro-anchorlink` elements inside `auro-nav` to let people jump to sections of a page.
 
 <div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/anchornav.html) -->

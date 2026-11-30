@@ -11,7 +11,8 @@ import tokensCss from "./styles/tokens.scss";
 
 // See https://git.io/JJ6SJ for "How to document your components using JSDoc"
 /**
- * The `auro-anchorlink` element is used to create anchor navigation links within a page, typically used inside an `auro-nav` component.
+ * A link that jumps to a section of the same page, used inside `auro-nav` to build anchor navigation.
+ * @summary A link to a section of the same page for `auro-nav` anchor navigation.
  * @customElement auro-anchorlink
  * 
  * Force a list of inherited auro-hyperlink properties to be hidden from the generated documentation.
@@ -23,7 +24,7 @@ export class AuroAnchorlink extends AuroHyperlink {
       ...super.properties,
 
       /**
-       * If set, the link is currently the active link in the parent `auro-nav`.
+       * Marks the link as the active link in the parent `auro-nav`. Selecting the link sets it.
        */
       active: {
         type: Boolean,
@@ -46,11 +47,11 @@ export class AuroAnchorlink extends AuroHyperlink {
   }
 
   /**
-   * This will register this element with the browser.
-   * @param {string} [name="auro-anchorlink"] - The name of the element that you want to register.
+   * Registers the element with the browser under a tag name.
+   * @param {string} [name="auro-anchorlink"] - The tag name to register the element under.
    *
    * @example
-   * AuroAnchorlink.register("custom-anchorlink") // this will register this element to <custom-anchorlink/>
+   * AuroAnchorlink.register("custom-anchorlink") // Registers this element as <custom-anchorlink>
    *
    */
   static register(name = "auro-anchorlink") {

@@ -10,7 +10,8 @@ import styleBreadcrumbCss from "./styles/style-breadcrumb.scss";
 import tokensCss from "./styles/tokens.scss";
 
 /**
- * The `auro-breadcrumb` element is a horizontal navigation component that indicates the current page's location within a navigational hierarchy, typically used within an `auro-nav` component.
+ * A link in a breadcrumb trail that points to one level of the site, used inside `auro-nav`. The last breadcrumb, which has no `href`, shows the current page in a muted color with no divider after it.
+ * @summary A breadcrumb link that shows one level of the site hierarchy inside `auro-nav`.
  * @customElement auro-breadcrumb
  * 
  * Force a list of inherited auro-hyperlink properties to be hidden from the generated documentation.
@@ -23,11 +24,11 @@ export class AuroBreadcrumb extends AuroHyperlink {
   }
 
   /**
-   * This will register this element with the browser.
-   * @param {string} [name="auro-breadcrumb"] - The name of the element that you want to register.
+   * Registers the element with the browser under a tag name.
+   * @param {string} [name="auro-breadcrumb"] - The tag name to register the element under.
    *
    * @example
-   * AuroBreadcrumb.register("custom-breadcrumb") // this will register this element to <custom-breadcrumb/>
+   * AuroBreadcrumb.register("custom-breadcrumb") // Registers this element as <custom-breadcrumb>
    *
    */
   static register(name = "auro-breadcrumb") {

@@ -7,4 +7,4 @@ AuroNav.register('custom-nav');
 AuroBreadcrumb.register('custom-breadcrumb');
 ```
 
-This will create a new custom element `<custom-nav>` and `<custom-breadcrumb>` that behaves exactly like `<auro-nav>` and `<auro-breadcrumb>`, allowing both to coexist on the same page without interfering with each other.
+This creates a `<custom-nav>` and a `<custom-breadcrumb>` element that behave exactly like `<auro-nav>` and `<auro-breadcrumb>`, so both can coexist on the same page without interfering with each other.
