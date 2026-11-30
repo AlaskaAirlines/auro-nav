@@ -32,11 +32,12 @@ export class AuroAnchorlink extends AuroHyperlink {
       },
 
       /**
-       * If true, the anchorlink will have a fluid-width UI.
-       * @default true
+       * Stretches the link to fill the width of its container. Applies only when `type="cta"`.
+       * @relevantWhen type === 'cta'
        */
       fluid: {
-        type: Boolean
+        type: Boolean,
+        reflect: true,
       }
     };
   }
