@@ -393,7 +393,7 @@ Use `auro-anchorlink` elements inside `auro-nav` to let people jump to sections 
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
 
-## Property & Attribute Examples
+## Property and attribute examples
 
 ### No home icon
 
@@ -428,7 +428,7 @@ Use the `noHomeIcon` attribute to remove the home icon from an `auro-nav` that c
 
 ## Restyle with CSS custom properties
 
-The component may be restyled by changing the values of the following token(s).
+Restyle the component by changing the values of the following tokens.
 
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/tokens.scss) -->
 <!-- The below code snippet is automatically added from ./../src/styles/tokens.scss -->
