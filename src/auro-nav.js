@@ -103,7 +103,7 @@ export class AuroNav extends LitElement {
       /**
        * Sets the CSS selector of the scrolling container that the anchor links navigate within, such as `.content`.
        */
-      anchorNavContent: { type: String },
+      anchorNavContent: { type: String, reflect: true },
 
       /**
        * Hides the home icon before the first `auro-breadcrumb`.
@@ -156,7 +156,7 @@ export class AuroNav extends LitElement {
 
   /**
    * @private
-   * @returns {void} Inserts home and chevron-left icons for every breadcrumb.
+   * @returns {void} Inserts a chevron-left icon in every breadcrumb, and a home icon unless `noHomeIcon` is set.
    */
   manageBreadcrumbs() {
     const breadcrumbs = [

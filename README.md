@@ -32,8 +32,7 @@ The following sections are editable by making changes to the following files:
 
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=./docs/partials/useCases.md) -->
 <!-- The below content is automatically added from ./docs/partials/useCases.md -->
-The `<auro-nav>` element acts as a container for a series of links representing a level of depth in the site content. 
-The `<auro-nav>` element should only be used for multi-page projects that have 3 to 5 levels of page depth.
+The `<auro-nav>` element acts as a container for a series of links representing a level of depth in the site content.
 <!-- AURO-GENERATED-CONTENT:END -->
 
 ## Install
