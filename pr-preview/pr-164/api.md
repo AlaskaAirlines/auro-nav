@@ -9,7 +9,7 @@ A link that jumps to a section of the same page, used inside `auro-nav` to build
 
 | Properties | Attributes | Modifiers | Type    | Default | Category | Relevant when    | Description                                                                                                                                                                                                                                                                                                                                                                                         |
 | ---------- | ---------- | --------- | ------- | ------- | -------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| fluid      | fluid      |           | boolean | `true`  | ui       | `type === 'cta'` | If true, the anchorlink will have a fluid-width UI.                                                                                                                                                                                                                                                                                                                                                 |
+| fluid      | fluid      |           | boolean |         | ui       | `type === 'cta'` | Stretches the link to fill the width of its container. Applies only when `type="cta"`.                                                                                                                                                                                                                                                                                                              |
 | href       | href       |           | string  |         | behavior |                  | Sets the address the link goes to, such as `/trips` or `https://www.alaskaair.com` (the link's `href`). Without a usable `href`, a standard or `nav` link without a `role` shows its content as plain text, and a `cta` link renders as a button.<br><br>Security: a `javascript:`, `data:`, or `vbscript:` address could run code, so the link drops it, but don't pass untrusted input as `href`. |
 | active     | active     |           | boolean |         |          |                  | Marks the link as the active link in the parent `auro-nav`. Selecting the link sets it.                                                                                                                                                                                                                                                                                                             |
 
@@ -324,12 +324,12 @@ Use `auro-anchorlink` elements inside `auro-nav` to let people jump to sections 
 <span slot="label">Anchor navigation</span>
 <span slot="mobileToggleCollapsed">View more</span>
 <span slot="mobileToggleExpanded">View less</span>
-<auro-anchorlink href="#sectionOne" fluid="false" small>Section 1</auro-anchorlink>
-<auro-anchorlink href="#sectionTwo" fluid="false" small>Section 2</auro-anchorlink>
-<auro-anchorlink href="#sectionTwoOne" fluid="false" small>Section 2.1</auro-anchorlink>
-<auro-anchorlink href="#sectionThree" fluid="false" small>Section 3</auro-anchorlink>
-<auro-anchorlink href="#sectionFour" fluid="false" small>Section 4 <em>- with really long text - Orci phasellus egestas tellus rutrum tellus pellentesque eu tincidunt tortor. Morbi quis commodo odio aenean sed adipiscing diam donec adipiscing. Luctus accumsan tortor posuere ac ut consequat. Pretium viverra suspendisse potenti nullam ac tortor.</em></auro-anchorlink>
-<auro-anchorlink href="#sectionFive" fluid="false" small>Section 5</auro-anchorlink>
+<auro-anchorlink href="#sectionOne" small>Section 1</auro-anchorlink>
+<auro-anchorlink href="#sectionTwo" small>Section 2</auro-anchorlink>
+<auro-anchorlink href="#sectionTwoOne" small>Section 2.1</auro-anchorlink>
+<auro-anchorlink href="#sectionThree" small>Section 3</auro-anchorlink>
+<auro-anchorlink href="#sectionFour" small>Section 4 <em>- with really long text - Orci phasellus egestas tellus rutrum tellus pellentesque eu tincidunt tortor. Morbi quis commodo odio aenean sed adipiscing diam donec adipiscing. Luctus accumsan tortor posuere ac ut consequat. Pretium viverra suspendisse potenti nullam ac tortor.</em></auro-anchorlink>
+<auro-anchorlink href="#sectionFive" small>Section 5</auro-anchorlink>
 </auro-nav>
 </div>
 <!-- AURO-GENERATED-CONTENT:END -->
@@ -382,12 +382,12 @@ Use `auro-anchorlink` elements inside `auro-nav` to let people jump to sections 
     &lt;span slot="label"&gt;Anchor navigation&lt;/span&gt;
     &lt;span slot="mobileToggleCollapsed"&gt;View more&lt;/span&gt;
     &lt;span slot="mobileToggleExpanded"&gt;View less&lt;/span&gt;
-    &lt;auro-anchorlink href="#sectionOne" fluid="false" small&gt;Section 1&lt;/auro-anchorlink&gt;
-    &lt;auro-anchorlink href="#sectionTwo" fluid="false" small&gt;Section 2&lt;/auro-anchorlink&gt;
-    &lt;auro-anchorlink href="#sectionTwoOne" fluid="false" small&gt;Section 2.1&lt;/auro-anchorlink&gt;
-    &lt;auro-anchorlink href="#sectionThree" fluid="false" small&gt;Section 3&lt;/auro-anchorlink&gt;
-    &lt;auro-anchorlink href="#sectionFour" fluid="false" small&gt;Section 4 &lt;em&gt;- with really long text - Orci phasellus egestas tellus rutrum tellus pellentesque eu tincidunt tortor. Morbi quis commodo odio aenean sed adipiscing diam donec adipiscing. Luctus accumsan tortor posuere ac ut consequat. Pretium viverra suspendisse potenti nullam ac tortor.&lt;/em&gt;&lt;/auro-anchorlink&gt;
-    &lt;auro-anchorlink href="#sectionFive" fluid="false" small&gt;Section 5&lt;/auro-anchorlink&gt;
+    &lt;auro-anchorlink href="#sectionOne" small&gt;Section 1&lt;/auro-anchorlink&gt;
+    &lt;auro-anchorlink href="#sectionTwo" small&gt;Section 2&lt;/auro-anchorlink&gt;
+    &lt;auro-anchorlink href="#sectionTwoOne" small&gt;Section 2.1&lt;/auro-anchorlink&gt;
+    &lt;auro-anchorlink href="#sectionThree" small&gt;Section 3&lt;/auro-anchorlink&gt;
+    &lt;auro-anchorlink href="#sectionFour" small&gt;Section 4 &lt;em&gt;- with really long text - Orci phasellus egestas tellus rutrum tellus pellentesque eu tincidunt tortor. Morbi quis commodo odio aenean sed adipiscing diam donec adipiscing. Luctus accumsan tortor posuere ac ut consequat. Pretium viverra suspendisse potenti nullam ac tortor.&lt;/em&gt;&lt;/auro-anchorlink&gt;
+    &lt;auro-anchorlink href="#sectionFive" small&gt;Section 5&lt;/auro-anchorlink&gt;
   &lt;/auro-nav&gt;
 &lt;/div&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
