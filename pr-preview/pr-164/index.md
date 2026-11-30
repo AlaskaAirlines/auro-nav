@@ -88,7 +88,7 @@ Use `auro-anchorlink` elements inside `auro-nav` to let people jump to sections 
 </style>
 <div class="anchorNavWithContentContainer">
 <div class="contentWrapper">
-      This is example content. Scrolling the content inside this box will automatically make selections in the menu on the right.
+      This is example content. Scrolling the content inside this box automatically updates the active link in the menu on the right.
 <div class="anchorNavContentContainer">
 <h2 id="sectionOne">Section 1</h2>
         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Id nibh tortor id aliquet lectus. Consequat interdum varius sit amet mattis vulputate. Ornare arcu dui vivamus arcu felis bibendum ut tristique et. Eget nunc lobortis mattis aliquam faucibus purus in. Eu nisl nunc mi ipsum faucibus vitae aliquet nec. Pellentesque sit amet porttitor eget dolor morbi non arcu. Turpis egestas maecenas pharetra convallis posuere morbi leo. Sagittis nisl rhoncus mattis rhoncus urna. Ut tellus elementum sagittis vitae. Viverra adipiscing at in tellus integer feugiat scelerisque.
@@ -146,7 +146,7 @@ Use `auro-anchorlink` elements inside `auro-nav` to let people jump to sections 
 &lt;/style&gt;
 &#10;&lt;div class="anchorNavWithContentContainer"&gt;
   &lt;div class="contentWrapper"&gt;
-    This is example content. Scrolling the content inside this box will automatically make selections in the menu on the right.
+    This is example content. Scrolling the content inside this box automatically updates the active link in the menu on the right.
     &lt;div class="anchorNavContentContainer"&gt;
       &lt;h2 id="sectionOne"&gt;Section 1&lt;/h2&gt;
       Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Id nibh tortor id aliquet lectus. Consequat interdum varius sit amet mattis vulputate. Ornare arcu dui vivamus arcu felis bibendum ut tristique et. Eget nunc lobortis mattis aliquam faucibus purus in. Eu nisl nunc mi ipsum faucibus vitae aliquet nec. Pellentesque sit amet porttitor eget dolor morbi non arcu. Turpis egestas maecenas pharetra convallis posuere morbi leo. Sagittis nisl rhoncus mattis rhoncus urna. Ut tellus elementum sagittis vitae. Viverra adipiscing at in tellus integer feugiat scelerisque.
