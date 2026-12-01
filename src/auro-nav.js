@@ -21,12 +21,26 @@ import styleCss from "./styles/style.scss";
 import tokensCss from "./styles/tokens.scss";
 
 /**
- * The `auro-nav` element provides a way to show users a secondary navigation aid that helps them understand the relation between the location of their current page and higher level pages.
+ * A secondary navigation aid that shows people where the current page sits in relation to higher-level pages, as breadcrumbs or as in-page anchor links.
+ *
+ * **Key capabilities**
+ * - **Breadcrumbs**: Put `auro-breadcrumb` elements in the default slot to show a home icon and chevron dividers, and a back arrow on small screens.
+ * - **Anchor navigation**: Put `auro-anchorlink` elements in the default slot and set `anchorNavContent` to mark the link for the section in view.
+ *
+ * **Example**
+ * ```html
+ * <auro-nav>
+ *   <auro-breadcrumb href="/">Home</auro-breadcrumb>
+ *   <auro-breadcrumb>Current</auro-breadcrumb>
+ * </auro-nav>
+ * ```
+ * @summary An accessible secondary navigation with breadcrumb trails and in-page anchor links.
  * @customElement auro-nav
  *
- * @slot Slot for insertion of navigation links.
- * @slot mobileToggleExpanded - Slot for button text in mobile when content is expanded.
- * @slot mobileToggleCollapsed - Slot for button text in mobile when content is collapsed.
+ * @slot - The `auro-breadcrumb` or `auro-anchorlink` elements, one for each link.
+ * @slot label - Text shown above the links, such as "Anchor navigation".
+ * @slot mobileToggleExpanded - Text for the toggle button on small screens when all links show, such as "View less". {@relevantWhen there are more than three anchor links}
+ * @slot mobileToggleCollapsed - Text for the toggle button on small screens when some links are hidden, such as "View more". {@relevantWhen there are more than three anchor links}
  */
 
 // build the component class
@@ -82,20 +96,26 @@ export class AuroNav extends LitElement {
       // ...super.properties,
 
       /**
-       * If set, defines the currently active link.
+       * Sets the anchor link marked as active. Updates as people scroll the content or select a link.
+       * @type {HTMLElement}
        */
-      activeLink: { type: Object },
+      activeLink: { type: Object, attribute: "activelink" },
 
       /**
-       * Defines the container that anchor links navigate within.
+       * Sets the CSS selector of the scrolling container that the anchor links navigate within, such as `.content`.
        */
-      anchorNavContent: { type: String },
+      anchorNavContent: {
+        type: String,
+        attribute: "anchornavcontent",
+        reflect: true
+      },
 
       /**
-       * If true, the home icon will not be displayed before first `auro-breadcrumb`.
+       * Hides the home icon before the first `auro-breadcrumb`.
        */
       noHomeIcon: {
         type: Boolean,
+        attribute: "nohomeicon",
         reflect: true
       },
     };
@@ -106,11 +126,11 @@ export class AuroNav extends LitElement {
   }
 
   /**
-   * This will register this element with the browser.
-   * @param {string} [name="auro-nav"] - The name of the element that you want to register.
+   * Registers the element with the browser under a tag name.
+   * @param {string} [name="auro-nav"] - The tag name to register the element under.
    *
    * @example
-   * AuroNav.register("custom-nav") // this will register this element to <custom-nav/>
+   * AuroNav.register("custom-nav") // Registers this element as <custom-nav>
    *
    */
   static register(name = "auro-nav") {
@@ -133,7 +153,7 @@ export class AuroNav extends LitElement {
 
   /**
    * @private
-   * @returns {void} Inserts home and chevron-left icons for every breadcrumb.
+   * @returns {void} Sets up breadcrumb icons and anchor link behavior when the slotted content changes.
    */
   handleSlotItems() {
     this.manageBreadcrumbs();
@@ -142,7 +162,7 @@ export class AuroNav extends LitElement {
 
   /**
    * @private
-   * @returns {void} Inserts home and chevron-left icons for every breadcrumb.
+   * @returns {void} Inserts a chevron-left icon in every breadcrumb, and a home icon unless `noHomeIcon` is set.
    */
   manageBreadcrumbs() {
     const breadcrumbs = [
@@ -171,7 +191,7 @@ export class AuroNav extends LitElement {
   }
 
   /**
-   * Used for the anchorLink version to bind events to all link elements in the slotted content.
+   * Binds events to all anchor links in the slotted content.
    * @private
    * @returns {void}
    */
@@ -213,7 +233,7 @@ export class AuroNav extends LitElement {
   }
 
   /**
-   * Used to toggle visibility of all links after the first 3 when viewed in the mobile layout.
+   * Toggles the visibility of all links after the first three in the mobile layout.
    * @private
    * @returns {void}
    */
@@ -228,7 +248,7 @@ export class AuroNav extends LitElement {
   }
 
   /**
-   * Used for the anchorLink version to animate the position and size of the marker used to identify the active link.
+   * Animates the position and size of the marker that identifies the active anchor link.
    * @private
    * @returns {void}
    */
@@ -250,10 +270,10 @@ export class AuroNav extends LitElement {
 
   /**
    * @private
-   * @param {Object} link - Hyperlink in which the auro-icon is inserted.
-   * @param {String} category - Category that the auro-icon is classified under.
-   * @param {String} name - Name of the auro-icon.
-   * @param {String} props - Custom CSS properties for auro-icon.
+   * @param {Object} link - The hyperlink in which the auro-icon is inserted.
+   * @param {String} category - The category that the auro-icon is classified under.
+   * @param {String} name - The name of the auro-icon.
+   * @param {String} props - The custom CSS properties for auro-icon.
    * @returns {void} Configures icon to be placed within each hyperlink.
    */
   insertIcon(link, category, name, props) {
@@ -300,7 +320,7 @@ export class AuroNav extends LitElement {
    * Used with the anchorLink version to determine if the designated content is currently viewable in the scrollbox.
    * @private
    * @param {Object} elem - The element to check if it is currently visible in the scrollContainer.
-   * @returns {Boolean} If true, the element passed in is visible.
+   * @returns {Boolean} True if the element passed in is visible; false otherwise.
    */
   isScrolledIntoView(elem) {
     const containerViewBottom =
