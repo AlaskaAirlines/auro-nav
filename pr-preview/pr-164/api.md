@@ -19,6 +19,12 @@ A link that jumps to a section of the same page, used inside `auro-nav` to build
 | -------- | ------------------------------------------------------------- | ------ | -------------------------------------------------------- |
 | register | `name` (string) - The tag name to register the element under. |        | Registers the element with the browser under a tag name. |
 
+### Events
+
+| Name                     | Description                                                           |
+| ------------------------ | --------------------------------------------------------------------- |
+| auroAnchorLink-activated | Fires when the link becomes the active link in the parent `auro-nav`. |
+
 ### Slots
 
 | Name      | Description                                         |
@@ -215,11 +221,11 @@ A secondary navigation aid that shows people where the current page sits in rela
 
 ### Properties and attributes
 
-| Properties       | Attributes       | Modifiers | Type    | Default | Description                                                                                                 |
-| ---------------- | ---------------- | --------- | ------- | ------- | ----------------------------------------------------------------------------------------------------------- |
-| activeLink       | activeLink       |           | object  |         | Sets the anchor link marked as active. Updates as people scroll the content or select a link.               |
-| anchorNavContent | anchorNavContent |           | string  |         | Sets the CSS selector of the scrolling container that the anchor links navigate within, such as `.content`. |
-| noHomeIcon       | noHomeIcon       |           | boolean |         | Hides the home icon before the first `auro-breadcrumb`.                                                     |
+| Properties       | Attributes       | Modifiers | Type        | Default | Description                                                                                                 |
+| ---------------- | ---------------- | --------- | ----------- | ------- | ----------------------------------------------------------------------------------------------------------- |
+| activeLink       | activelink       |           | HTMLElement |         | Sets the anchor link marked as active. Updates as people scroll the content or select a link.               |
+| anchorNavContent | anchornavcontent |           | string      |         | Sets the CSS selector of the scrolling container that the anchor links navigate within, such as `.content`. |
+| noHomeIcon       | nohomeicon       |           | boolean     |         | Hides the home icon before the first `auro-breadcrumb`.                                                     |
 
 ### Methods
 
