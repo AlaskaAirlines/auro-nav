@@ -97,19 +97,25 @@ export class AuroNav extends LitElement {
 
       /**
        * Sets the anchor link marked as active. Updates as people scroll the content or select a link.
+       * @type {HTMLElement}
        */
-      activeLink: { type: Object },
+      activeLink: { type: Object, attribute: "activelink" },
 
       /**
        * Sets the CSS selector of the scrolling container that the anchor links navigate within, such as `.content`.
        */
-      anchorNavContent: { type: String, reflect: true },
+      anchorNavContent: {
+        type: String,
+        attribute: "anchornavcontent",
+        reflect: true
+      },
 
       /**
        * Hides the home icon before the first `auro-breadcrumb`.
        */
       noHomeIcon: {
         type: Boolean,
+        attribute: "nohomeicon",
         reflect: true
       },
     };

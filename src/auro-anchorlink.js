@@ -13,6 +13,7 @@ import tokensCss from "./styles/tokens.scss";
 /**
  * A link that jumps to a section of the same page, used inside `auro-nav` to build anchor navigation.
  * @summary A link to a section of the same page for `auro-nav` anchor navigation.
+ * @fires auroAnchorLink-activated - Fires when the link becomes the active link in the parent `auro-nav`.
  * @customElement auro-anchorlink
  * 
  * Force a list of inherited auro-hyperlink properties to be hidden from the generated documentation.
