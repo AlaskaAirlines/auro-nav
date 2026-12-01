@@ -52,9 +52,9 @@
     "web components"
   ],
   "scripts": {
-    "build": "auro build",
+    "build": "auro build && auro cem-check",
     "build:version": "node ./scripts/version.mjs",
-    "cem:check": "auro docs --cem --skip-readme && git diff --exit-code -- custom-elements.json",
+    "cem:check": "auro cem-check",
     "dev": "auro dev -w -s",
     "dev:open": "auro dev -w -s --open",
     "lint": "biome check --no-errors-on-unmatched && stylelint \"./src/**/*.scss\"",
