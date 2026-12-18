@@ -37,10 +37,10 @@ import tokensCss from "./styles/tokens.scss";
  * @summary An accessible secondary navigation with breadcrumb trails and in-page anchor links.
  * @customElement auro-nav
  *
- * @slot - The `auro-breadcrumb` or `auro-anchorlink` elements, one for each link.
- * @slot label - Text shown above the links, such as "Anchor navigation".
- * @slot mobileToggleExpanded - Text for the toggle button on small screens when all links show, such as "View less". {@relevantWhen there are more than three anchor links}
- * @slot mobileToggleCollapsed - Text for the toggle button on small screens when some links are hidden, such as "View more". {@relevantWhen there are more than three anchor links}
+ * @slot - The `auro-breadcrumb` or `auro-anchorlink` elements, one for each link. {@category ui}
+ * @slot label - Text shown above the links, such as "Anchor navigation". {@category ui}
+ * @slot mobileToggleExpanded - Text for the toggle button on small screens when all links show, such as "View less". {@relevantWhen there are more than three anchor links} {@category ui}
+ * @slot mobileToggleCollapsed - Text for the toggle button on small screens when some links are hidden, such as "View more". {@relevantWhen there are more than three anchor links} {@category ui}
  */
 
 // build the component class
@@ -98,11 +98,13 @@ export class AuroNav extends LitElement {
       /**
        * Sets the anchor link marked as active. Updates as people scroll the content or select a link.
        * @type {HTMLElement}
+       * @category behavior
        */
       activeLink: { type: Object, attribute: "activelink" },
 
       /**
        * Sets the CSS selector of the scrolling container that the anchor links navigate within, such as `.content`.
+       * @category behavior
        */
       anchorNavContent: {
         type: String,
@@ -112,6 +114,7 @@ export class AuroNav extends LitElement {
 
       /**
        * Hides the home icon before the first `auro-breadcrumb`.
+       * @category ui
        */
       noHomeIcon: {
         type: Boolean,

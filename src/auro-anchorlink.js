@@ -26,6 +26,7 @@ export class AuroAnchorlink extends AuroHyperlink {
 
       /**
        * Marks the link as the active link in the parent `auro-nav`. Selecting the link sets it.
+       * @category behavior
        */
       active: {
         type: Boolean,
