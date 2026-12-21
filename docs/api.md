@@ -24,9 +24,9 @@ A link that jumps to a section of the same page, used inside `auro-nav` to build
 
 ### Slots
 
-| Name      | Description                                         |
-| --------- | --------------------------------------------------- |
-| (default) | The link's visible content: text, an icon, or both. |
+| Name      | Category | Description                                         |
+| --------- | -------- | --------------------------------------------------- |
+| (default) | ui       | The link's visible content: text, an icon, or both. |
 
 ### CSS shadow parts
 
@@ -122,9 +122,9 @@ A link in a breadcrumb trail that points to one level of the site, used inside `
 
 ### Slots
 
-| Name      | Description                                         |
-| --------- | --------------------------------------------------- |
-| (default) | The link's visible content: text, an icon, or both. |
+| Name      | Category | Description                                         |
+| --------- | -------- | --------------------------------------------------- |
+| (default) | ui       | The link's visible content: text, an icon, or both. |
 
 ### CSS shadow parts
 
