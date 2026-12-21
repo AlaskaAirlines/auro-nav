@@ -36,6 +36,7 @@ export class AuroAnchorlink extends AuroHyperlink {
       /**
        * Stretches the link to fill the width of its container. Applies only when `type="cta"`.
        * @relevantWhen type === 'cta'
+       * @category ui
        */
       fluid: {
         type: Boolean,
