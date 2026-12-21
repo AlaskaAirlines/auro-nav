@@ -6,9 +6,9 @@ A link that jumps to a section of the same page, used inside `auro-nav` to build
 
 | Properties | Attributes | Modifiers | Type    | Default | Category | Relevant when    | Description                                                                                                                                                                                                                                                                                                                                                                                         |
 | ---------- | ---------- | --------- | ------- | ------- | -------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| fluid      | fluid      |           | boolean |         | ui       | `type === 'cta'` | Stretches the link to fill the width of its container. Applies only when `type="cta"`.                                                                                                                                                                                                                                                                                                              |
+| active     | active     |           | boolean |         | behavior |                  | Marks the link as the active link in the parent `auro-nav`. Selecting the link sets it.                                                                                                                                                                                                                                                                                                             |
 | href       | href       |           | string  |         | behavior |                  | Sets the address the link goes to, such as `/trips` or `https://www.alaskaair.com` (the link's `href`). Without a usable `href`, a standard or `nav` link without a `role` shows its content as plain text, and a `cta` link renders as a button.<br><br>Security: a `javascript:`, `data:`, or `vbscript:` address could run code, so the link drops it, but don't pass untrusted input as `href`. |
-| active     | active     |           | boolean |         |          |                  | Marks the link as the active link in the parent `auro-nav`. Selecting the link sets it.                                                                                                                                                                                                                                                                                                             |
+| fluid      | fluid      |           | boolean |         | ui       | `type === 'cta'` | Stretches the link to fill the width of its container. Applies only when `type="cta"`.                                                                                                                                                                                                                                                                                                              |
 
 ### Methods
 
@@ -24,9 +24,9 @@ A link that jumps to a section of the same page, used inside `auro-nav` to build
 
 ### Slots
 
-| Name      | Description                                         |
-| --------- | --------------------------------------------------- |
-| (default) | The link's visible content: text, an icon, or both. |
+| Name      | Category | Description                                         |
+| --------- | -------- | --------------------------------------------------- |
+| (default) | ui       | The link's visible content: text, an icon, or both. |
 
 ### CSS shadow parts
 
@@ -122,9 +122,9 @@ A link in a breadcrumb trail that points to one level of the site, used inside `
 
 ### Slots
 
-| Name      | Description                                         |
-| --------- | --------------------------------------------------- |
-| (default) | The link's visible content: text, an icon, or both. |
+| Name      | Category | Description                                         |
+| --------- | -------- | --------------------------------------------------- |
+| (default) | ui       | The link's visible content: text, an icon, or both. |
 
 ### CSS shadow parts
 
@@ -220,11 +220,11 @@ A secondary navigation aid that shows people where the current page sits in rela
 
 ### Properties and attributes
 
-| Properties       | Attributes       | Modifiers | Type        | Default | Description                                                                                                 |
-| ---------------- | ---------------- | --------- | ----------- | ------- | ----------------------------------------------------------------------------------------------------------- |
-| activeLink       | activelink       |           | HTMLElement |         | Sets the anchor link marked as active. Updates as people scroll the content or select a link.               |
-| anchorNavContent | anchornavcontent |           | string      |         | Sets the CSS selector of the scrolling container that the anchor links navigate within, such as `.content`. |
-| noHomeIcon       | nohomeicon       |           | boolean     |         | Hides the home icon before the first `auro-breadcrumb`.                                                     |
+| Properties       | Attributes       | Modifiers | Type        | Default | Category | Description                                                                                                 |
+| ---------------- | ---------------- | --------- | ----------- | ------- | -------- | ----------------------------------------------------------------------------------------------------------- |
+| activeLink       | activelink       |           | HTMLElement |         | behavior | Sets the anchor link marked as active. Updates as people scroll the content or select a link.               |
+| anchorNavContent | anchornavcontent |           | string      |         | behavior | Sets the CSS selector of the scrolling container that the anchor links navigate within, such as `.content`. |
+| noHomeIcon       | nohomeicon       |           | boolean     |         | ui       | Hides the home icon before the first `auro-breadcrumb`.                                                     |
 
 ### Methods
 
@@ -234,9 +234,9 @@ A secondary navigation aid that shows people where the current page sits in rela
 
 ### Slots
 
-| Name                  | Description                                                                                  |
-| --------------------- | -------------------------------------------------------------------------------------------- |
-| (default)             | The `auro-breadcrumb` or `auro-anchorlink` elements, one for each link.                      |
-| label                 | Text shown above the links, such as "Anchor navigation".                                     |
-| mobileToggleCollapsed | Text for the toggle button on small screens when some links are hidden, such as "View more". |
-| mobileToggleExpanded  | Text for the toggle button on small screens when all links show, such as "View less".        |
+| Name                  | Category | Description                                                                                  |
+| --------------------- | -------- | -------------------------------------------------------------------------------------------- |
+| (default)             | ui       | The `auro-breadcrumb` or `auro-anchorlink` elements, one for each link.                      |
+| label                 | ui       | Text shown above the links, such as "Anchor navigation".                                     |
+| mobileToggleCollapsed | ui       | Text for the toggle button on small screens when some links are hidden, such as "View more". |
+| mobileToggleExpanded  | ui       | Text for the toggle button on small screens when all links show, such as "View less".        |

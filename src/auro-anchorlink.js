@@ -26,6 +26,7 @@ export class AuroAnchorlink extends AuroHyperlink {
 
       /**
        * Marks the link as the active link in the parent `auro-nav`. Selecting the link sets it.
+       * @category behavior
        */
       active: {
         type: Boolean,
@@ -35,6 +36,7 @@ export class AuroAnchorlink extends AuroHyperlink {
       /**
        * Stretches the link to fill the width of its container. Applies only when `type="cta"`.
        * @relevantWhen type === 'cta'
+       * @category ui
        */
       fluid: {
         type: Boolean,
