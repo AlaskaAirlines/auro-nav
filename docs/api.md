@@ -234,9 +234,9 @@ A secondary navigation aid that shows people where the current page sits in rela
 
 ### Slots
 
-| Name                  | Category | Description                                                                                  |
-| --------------------- | -------- | -------------------------------------------------------------------------------------------- |
-| (default)             | ui       | The `auro-breadcrumb` or `auro-anchorlink` elements, one for each link.                      |
-| label                 | ui       | Text shown above the links, such as "Anchor navigation".                                     |
-| mobileToggleCollapsed | ui       | Text for the toggle button on small screens when some links are hidden, such as "View more". |
-| mobileToggleExpanded  | ui       | Text for the toggle button on small screens when all links show, such as "View less".        |
+| Name                  | Category | Description                                                                                                                                          |
+| --------------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| (default)             | ui       | The `auro-breadcrumb` or `auro-anchorlink` elements, one for each link.                                                                              |
+| label                 | ui       | Text shown above the links, such as "Anchor navigation".                                                                                             |
+| mobileToggleCollapsed | ui       | Text for the toggle button on small screens when some links are hidden, such as "View more". Shown only when there are more than three anchor links. |
+| mobileToggleExpanded  | ui       | Text for the toggle button on small screens when all links show, such as "View less". Shown only when there are more than three anchor links.        |
