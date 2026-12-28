@@ -19,7 +19,9 @@ Use `auro-breadcrumb` for each link. Leave `href` off the last one, which repres
 
 ## Anchornav
 
-Use `auro-anchorlink` elements inside `auro-nav` to let people jump to sections of a page.
+Use `auro-anchorlink` elements inside `auro-nav` to let people jump to sections of a page. In a real page, point each link's `href` at the id of a section heading.
+
+The sections in this example are placeholder content. Their targets are paragraphs instead of headings so the example doesn't add placeholder headings to this page's outline.
 
 <div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/anchornav.html) -->
