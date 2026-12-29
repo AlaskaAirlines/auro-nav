@@ -235,12 +235,12 @@ A secondary navigation aid that shows people where the current page sits in rela
 
 ### Slots
 
-| Name                  | Category | Description                                                                                  |
-| --------------------- | -------- | -------------------------------------------------------------------------------------------- |
-| (default)             | ui       | The `auro-breadcrumb` or `auro-anchorlink` elements, one for each link.                      |
-| label                 | ui       | Text shown above the links, such as "Anchor navigation".                                     |
-| mobileToggleCollapsed | ui       | Text for the toggle button on small screens when some links are hidden, such as "View more". |
-| mobileToggleExpanded  | ui       | Text for the toggle button on small screens when all links show, such as "View less".        |
+| Name                  | Category | Description                                                                                                                                          |
+| --------------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| (default)             | ui       | The `auro-breadcrumb` or `auro-anchorlink` elements, one for each link.                                                                              |
+| label                 | ui       | Text shown above the links, such as "Anchor navigation".                                                                                             |
+| mobileToggleCollapsed | ui       | Text for the toggle button on small screens when some links are hidden, such as "View more". Shown only when there are more than three anchor links. |
+| mobileToggleExpanded  | ui       | Text for the toggle button on small screens when all links show, such as "View less". Shown only when there are more than three anchor links.        |
 <!-- AURO-GENERATED-CONTENT:END -->
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../docs/pages/examples.md) -->
 <!-- The below content is automatically added from ./../docs/pages/examples.md -->
@@ -279,7 +279,9 @@ Use `auro-breadcrumb` for each link. Leave `href` off the last one, which repres
 
 ## Anchornav
 
-Use `auro-anchorlink` elements inside `auro-nav` to let people jump to sections of a page.
+Use `auro-anchorlink` elements inside `auro-nav` to let people jump to sections of a page. In a real page, point each link's `href` at the id of a section heading.
+
+The sections in this example are placeholder content. Their targets are paragraphs instead of headings so the example doesn't add placeholder headings to this page's outline.
 
 <div class="exampleWrapper">
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/anchornav.html) -->
@@ -313,17 +315,22 @@ Use `auro-anchorlink` elements inside `auro-nav` to let people jump to sections 
 <div class="contentWrapper">
     This is example content. Scrolling the content inside this box automatically updates the active link in the menu on the right.
 <div class="anchorNavContentContainer">
-<h2 id="sectionOne">Section 1</h2>
+<!--
+        Placeholder content. The anchor link targets are paragraphs, not headings, so this
+        example doesn't add placeholder headings to the page outline. In a real page, point
+        each anchor link at the id of the page's actual section heading.
+      -->
+<p id="sectionOne"><strong>Section 1</strong></p>
       Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Id nibh tortor id aliquet lectus. Consequat interdum varius sit amet mattis vulputate. Ornare arcu dui vivamus arcu felis bibendum ut tristique et. Eget nunc lobortis mattis aliquam faucibus purus in. Eu nisl nunc mi ipsum faucibus vitae aliquet nec. Pellentesque sit amet porttitor eget dolor morbi non arcu. Turpis egestas maecenas pharetra convallis posuere morbi leo. Sagittis nisl rhoncus mattis rhoncus urna. Ut tellus elementum sagittis vitae. Viverra adipiscing at in tellus integer feugiat scelerisque.
-<h2 id="sectionTwo">Section 2</h2>
+<p id="sectionTwo"><strong>Section 2</strong></p>
       Sem fringilla ut morbi tincidunt augue interdum velit euismod in. Sed euismod nisi porta lorem mollis aliquam ut. Ac turpis egestas sed tempus urna et. Lectus urna duis convallis convallis tellus. Tincidunt lobortis feugiat vivamus at augue eget arcu dictum. Odio facilisis mauris sit amet massa vitae tortor condimentum lacinia. Dictum sit amet justo donec enim diam. Bibendum est ultricies integer quis auctor elit sed vulputate mi. Amet luctus venenatis lectus magna fringilla urna porttitor rhoncus dolor. Orci phasellus egestas tellus rutrum tellus pellentesque eu. Sociis natoque penatibus et magnis dis. Aliquam purus sit amet luctus venenatis. Sed elementum tempus egestas sed sed risus pretium quam.
-<h3 id="sectionTwoOne">Section 2.1</h3>
+<p id="sectionTwoOne"><strong>Section 2.1</strong></p>
       Orci phasellus egestas tellus rutrum tellus pellentesque eu tincidunt tortor. Morbi quis commodo odio aenean sed adipiscing diam donec adipiscing. Luctus accumsan tortor posuere ac ut consequat. Pretium viverra suspendisse potenti nullam ac tortor. Sollicitudin ac orci phasellus egestas tellus. Dictum sit amet justo donec enim. Quam quisque id diam vel quam elementum pulvinar. In mollis nunc sed id semper risus in. Tellus integer feugiat scelerisque varius morbi enim nunc faucibus. Duis ut diam quam nulla porttitor massa id.
-<h2 id="sectionThree">Section 3</h2>
+<p id="sectionThree"><strong>Section 3</strong></p>
       Scelerisque viverra mauris in aliquam sem. Sollicitudin aliquam ultrices sagittis orci a scelerisque purus. Accumsan in nisl nisi scelerisque eu ultrices vitae auctor. Augue interdum velit euismod in pellentesque massa. Orci phasellus egestas tellus rutrum tellus pellentesque eu tincidunt. Adipiscing elit ut aliquam purus. Non sodales neque sodales ut etiam. Amet commodo nulla facilisi nullam vehicula ipsum a. Nunc sed blandit libero volutpat sed cras. Vestibulum sed arcu non odio euismod lacinia at quis. Sagittis eu volutpat odio facilisis. Ipsum suspendisse ultrices gravida dictum fusce ut. Ut sem nulla pharetra diam sit amet nisl. Nec tincidunt praesent semper feugiat nibh. Urna neque viverra justo nec ultrices dui.
-<h2 id="sectionFour">Section 4</h2>
+<p id="sectionFour"><strong>Section 4</strong></p>
       Massa sapien faucibus et molestie ac feugiat. Ullamcorper a lacus vestibulum sed arcu non odio euismod lacinia. Ultrices mi tempus imperdiet nulla malesuada pellentesque. A diam sollicitudin tempor id eu nisl nunc. Morbi non arcu risus quis varius. Aliquam eleifend mi in nulla. Posuere sollicitudin aliquam ultrices sagittis orci a scelerisque. Sit amet facilisis magna etiam tempor orci eu lobortis. Tellus cras adipiscing enim eu turpis egestas. Odio euismod lacinia at quis risus. Posuere lorem ipsum dolor sit amet. Dolor sit amet consectetur adipiscing elit duis tristique sollicitudin nibh. At volutpat diam ut venenatis tellus in metus vulputate. Vivamus at augue eget arcu dictum varius duis at. Dictum sit amet justo donec enim diam vulputate ut. Euismod in pellentesque massa placerat duis ultricies lacus sed. Vitae nunc sed velit dignissim sodales ut eu sem integer.
-<h2 id="sectionFive">Section 5</h2>
+<p id="sectionFive"><strong>Section 5</strong></p>
       Orci phasellus egestas tellus rutrum tellus pellentesque eu tincidunt tortor. Morbi quis commodo odio aenean sed adipiscing diam donec adipiscing. Luctus accumsan tortor posuere ac ut consequat. Pretium viverra suspendisse potenti nullam ac tortor. Sollicitudin ac orci phasellus egestas tellus. Dictum sit amet justo donec enim. Quam quisque id diam vel quam elementum pulvinar. In mollis nunc sed id semper risus in. Tellus integer feugiat scelerisque varius morbi enim nunc faucibus. Duis ut diam quam nulla porttitor massa id.
 </div>
 </div>
@@ -370,17 +377,22 @@ Use `auro-anchorlink` elements inside `auro-nav` to let people jump to sections 
   &lt;div class="contentWrapper"&gt;
     This is example content. Scrolling the content inside this box automatically updates the active link in the menu on the right.
     &lt;div class="anchorNavContentContainer"&gt;
-      &lt;h2 id="sectionOne"&gt;Section 1&lt;/h2&gt;
+      &lt;!--
+        Placeholder content. The anchor link targets are paragraphs, not headings, so this
+        example doesn't add placeholder headings to the page outline. In a real page, point
+        each anchor link at the id of the page's actual section heading.
+      --&gt;
+      &lt;p id="sectionOne"&gt;&lt;strong&gt;Section 1&lt;/strong&gt;&lt;/p&gt;
       Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Id nibh tortor id aliquet lectus. Consequat interdum varius sit amet mattis vulputate. Ornare arcu dui vivamus arcu felis bibendum ut tristique et. Eget nunc lobortis mattis aliquam faucibus purus in. Eu nisl nunc mi ipsum faucibus vitae aliquet nec. Pellentesque sit amet porttitor eget dolor morbi non arcu. Turpis egestas maecenas pharetra convallis posuere morbi leo. Sagittis nisl rhoncus mattis rhoncus urna. Ut tellus elementum sagittis vitae. Viverra adipiscing at in tellus integer feugiat scelerisque.
-      &lt;h2 id="sectionTwo"&gt;Section 2&lt;/h2&gt;
+      &lt;p id="sectionTwo"&gt;&lt;strong&gt;Section 2&lt;/strong&gt;&lt;/p&gt;
       Sem fringilla ut morbi tincidunt augue interdum velit euismod in. Sed euismod nisi porta lorem mollis aliquam ut. Ac turpis egestas sed tempus urna et. Lectus urna duis convallis convallis tellus. Tincidunt lobortis feugiat vivamus at augue eget arcu dictum. Odio facilisis mauris sit amet massa vitae tortor condimentum lacinia. Dictum sit amet justo donec enim diam. Bibendum est ultricies integer quis auctor elit sed vulputate mi. Amet luctus venenatis lectus magna fringilla urna porttitor rhoncus dolor. Orci phasellus egestas tellus rutrum tellus pellentesque eu. Sociis natoque penatibus et magnis dis. Aliquam purus sit amet luctus venenatis. Sed elementum tempus egestas sed sed risus pretium quam.
-      &lt;h3 id="sectionTwoOne"&gt;Section 2.1&lt;/h3&gt;
+      &lt;p id="sectionTwoOne"&gt;&lt;strong&gt;Section 2.1&lt;/strong&gt;&lt;/p&gt;
       Orci phasellus egestas tellus rutrum tellus pellentesque eu tincidunt tortor. Morbi quis commodo odio aenean sed adipiscing diam donec adipiscing. Luctus accumsan tortor posuere ac ut consequat. Pretium viverra suspendisse potenti nullam ac tortor. Sollicitudin ac orci phasellus egestas tellus. Dictum sit amet justo donec enim. Quam quisque id diam vel quam elementum pulvinar. In mollis nunc sed id semper risus in. Tellus integer feugiat scelerisque varius morbi enim nunc faucibus. Duis ut diam quam nulla porttitor massa id.
-      &lt;h2 id="sectionThree"&gt;Section 3&lt;/h2&gt;
+      &lt;p id="sectionThree"&gt;&lt;strong&gt;Section 3&lt;/strong&gt;&lt;/p&gt;
       Scelerisque viverra mauris in aliquam sem. Sollicitudin aliquam ultrices sagittis orci a scelerisque purus. Accumsan in nisl nisi scelerisque eu ultrices vitae auctor. Augue interdum velit euismod in pellentesque massa. Orci phasellus egestas tellus rutrum tellus pellentesque eu tincidunt. Adipiscing elit ut aliquam purus. Non sodales neque sodales ut etiam. Amet commodo nulla facilisi nullam vehicula ipsum a. Nunc sed blandit libero volutpat sed cras. Vestibulum sed arcu non odio euismod lacinia at quis. Sagittis eu volutpat odio facilisis. Ipsum suspendisse ultrices gravida dictum fusce ut. Ut sem nulla pharetra diam sit amet nisl. Nec tincidunt praesent semper feugiat nibh. Urna neque viverra justo nec ultrices dui.
-      &lt;h2 id="sectionFour"&gt;Section 4&lt;/h2&gt;
+      &lt;p id="sectionFour"&gt;&lt;strong&gt;Section 4&lt;/strong&gt;&lt;/p&gt;
       Massa sapien faucibus et molestie ac feugiat. Ullamcorper a lacus vestibulum sed arcu non odio euismod lacinia. Ultrices mi tempus imperdiet nulla malesuada pellentesque. A diam sollicitudin tempor id eu nisl nunc. Morbi non arcu risus quis varius. Aliquam eleifend mi in nulla. Posuere sollicitudin aliquam ultrices sagittis orci a scelerisque. Sit amet facilisis magna etiam tempor orci eu lobortis. Tellus cras adipiscing enim eu turpis egestas. Odio euismod lacinia at quis risus. Posuere lorem ipsum dolor sit amet. Dolor sit amet consectetur adipiscing elit duis tristique sollicitudin nibh. At volutpat diam ut venenatis tellus in metus vulputate. Vivamus at augue eget arcu dictum varius duis at. Dictum sit amet justo donec enim diam vulputate ut. Euismod in pellentesque massa placerat duis ultricies lacus sed. Vitae nunc sed velit dignissim sodales ut eu sem integer.
-      &lt;h2 id="sectionFive"&gt;Section 5&lt;/h2&gt;
+      &lt;p id="sectionFive"&gt;&lt;strong&gt;Section 5&lt;/strong&gt;&lt;/p&gt;
       Orci phasellus egestas tellus rutrum tellus pellentesque eu tincidunt tortor. Morbi quis commodo odio aenean sed adipiscing diam donec adipiscing. Luctus accumsan tortor posuere ac ut consequat. Pretium viverra suspendisse potenti nullam ac tortor. Sollicitudin ac orci phasellus egestas tellus. Dictum sit amet justo donec enim. Quam quisque id diam vel quam elementum pulvinar. In mollis nunc sed id semper risus in. Tellus integer feugiat scelerisque varius morbi enim nunc faucibus. Duis ut diam quam nulla porttitor massa id.
     &lt;/div&gt;
   &lt;/div&gt;
