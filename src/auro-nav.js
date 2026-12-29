@@ -39,8 +39,8 @@ import tokensCss from "./styles/tokens.scss";
  *
  * @slot - The `auro-breadcrumb` or `auro-anchorlink` elements, one for each link. {@category ui}
  * @slot label - Text shown above the links, such as "Anchor navigation". {@category ui}
- * @slot mobileToggleExpanded - Text for the toggle button on small screens when all links show, such as "View less". {@relevantWhen there are more than three anchor links} {@category ui}
- * @slot mobileToggleCollapsed - Text for the toggle button on small screens when some links are hidden, such as "View more". {@relevantWhen there are more than three anchor links} {@category ui}
+ * @slot mobileToggleExpanded - Text for the toggle button on small screens when all links show, such as "View less". Shown only when there are more than three anchor links. {@category ui}
+ * @slot mobileToggleCollapsed - Text for the toggle button on small screens when some links are hidden, such as "View more". Shown only when there are more than three anchor links. {@category ui}
  */
 
 // build the component class
